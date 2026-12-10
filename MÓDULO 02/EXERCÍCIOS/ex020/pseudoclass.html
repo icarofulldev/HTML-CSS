@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Classes</title>
+    <style>
+        .principal{
+            display: inline-block;
+            background-color: gray;
+            border: 1px solid black;
+            text-align: center;
+            height: 200px;
+            width: 200px;
+        }
+
+        .testando {
+            text-align: center;
+        }
+
+        div#d1:hover {
+            background-image: linear-gradient(to top, green, #4dfa4d);
+        }
+
+        div#d2:hover {
+            background-image: linear-gradient(to top, yellow, #ffff9a );
+        }
+
+        div#d3:hover {
+            background-image: linear-gradient(to top, red, #ff9e9e);
+        }
+    </style>
+</head>
+<body>
+    <div class="testando">
+        <div id="d1" class="principal">01</div>
+        <div id="d2" class="principal">02</div>
+        <div id="d3" class="principal">03 </div>
+    </div>
+</body>
+</html>

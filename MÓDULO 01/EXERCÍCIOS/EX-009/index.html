@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AULA 08</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>OUTRAS FORMATAÇÕES</h1>
+    <hr>
+    <h2>CÓDIGO-FONTE E PRÉ-FORMATAÇÃO</h2>
+    <h3>USANDO A TAG &lt;code&gt;</h3>
+    <p>O codigo <code>"print("Olá, mundo!")"</code> foi escrito em Python e envelopada com a tag &lt;code&gt;</p>
+    <h3>USANDO A TAG &lt;pre&gt;</h3>
+    <p>Caso seja uma código grande, antes da tag &lt;code&gt; use a tag &lt;pre&gt;:</p>
+    <pre>
+        <code>
+idade = 18
+
+    if idade >= 18:
+        print("Você é maior de idade.")
+    else:
+        print("Você é menor de idade.")
+        </code>
+    </pre>
+    <p>Essa tag, respeita os espaçamentos, indentação, quebras de linha, etc, do texo.</p>
+    <hr>
+    <h2>CITAÇÕES</h2>
+    <h3>CITAÇÃO SIMPLES</h3>
+    <p>No texto abaixo temos uma citação:</p>
+    <p>quando eu era novo minha mâe dizia: <q>Meu filho você vai ver coisa.</q></p>
+    <p>A citação adiciona aspas (""). Usamos a tag &lt;q&gt; quando há citações.</p>
+    <h3>CITAÇÃO COMPLETA</h3>
+    <p>Então disse o escritor Antoine de Saint-Exupéry em seu livro <cite>O PEQUENO PRINCIPE</cite>:</p>
+    <blockquote cite="https://www.sesirs.org.br/sites/default/files/paragraph--files/o_pequeno_principe_-_antoine_de_saint-exupery_1.pdf">
+        Peço perdão às crianças por dedicar este livro a uma pessoa
+grande. Tenho uma desculpa séria: essa pessoa grande é o melhor
+amigo que possuo no mundo. Tenho uma outra desculpa: essa pessoa
+grande é capaz de compreender todas as coisas, até mesmo os livros
+de criança. Tenho ainda uma terceira: essa pessoa grande mora na
+França, e ela tem fome e frio.
+Ela precisa de consolo. Se todas essas desculpas não bastam, eu
+dedico então esse livro à criança que essa pessoa grande já foi. Todas
+as pessoas grandes foram um dia crianças (mas poucas se lembram
+disso). Corrijo, portanto, a dedicatória: A LÉON WERTH QUANDO ELE ERA PEQUENINO.    
+    </blockquote>
+    <p>Fiz essa menção completa usando a tag &lt;blockquote&gt;. Inseri um link usando o parametro "cite=".</p>
+    <hr>
+    <h2>ABREVIAÇÃO</h2>
+    <p>Estou estudando <abbr title="Hypertext Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>, no <abbr title="CursoEmVideo.com">CEV.com</abbr>.</p>
+    <p>Se passar o cursor por cima das abreviações, verá seus nomes. Fiz isso usando a tag &lt;abbr&gt;</p>
+</body>
+</html>

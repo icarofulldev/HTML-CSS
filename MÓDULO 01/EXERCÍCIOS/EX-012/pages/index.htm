@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../icons/whatsapp_logo_icon_181734.png" type="image/x-icon">
+    <title>CAPITULO 11</title>
+</head>
+<body>
+    <h1>IMAGENS FLEXIVEIS</h1>
+    <h2>TESTANDO IMAGEM FLEXIVEL</h2>
+    <picture>
+        <source
+        media="(max-width: 750px)"
+        srcset="../images/imagemtestemp.jpg"
+        type="image/jpg">
+        <source 
+        media="(max-width: 1050px)"
+        srcset="../images/imagemtestem.jpg" 
+        type="image/jpg">
+        <img src="../images/imagemteste.jpg" alt="IMAGEM TESTE"> 
+    </picture>
+    <hr>
+    <h1>AUDIO</h1>
+    <audio preload="metadata" controls loop>
+        <source src="../audio/audio_zelda.mp3" type="audio/mpeg">
+        <source src="../audio/audio_zelda.ogg" type="audio/ogg">
+        <source src="../audio/audio_zelda.wav" type="audio/wav">
+        <p>Seu navegador não suporta audio <a href="../audio/audio_zelda.mp3" download="audio_zelda.mp3" type="audio/mpeg"></a></p>
+    </audio>
+    <hr>
+    <h1>VIDEOS</h1>
+    <video width="538" height="914" poster="../images/thumb.jpg" autoplay loop muted loanding="lazy">
+        <source src="../video/video.webm" type="video/webm">
+        <source src="../video/video.mp4" type="video/mp4">
+        <source src="../video/video.ogv" type="video/ogg">
+        <p>Baixe o video <a href="../video/video.mp4" download="video.mp4" type="video/mp4">aqui</a></p> 
+    </video>
+    <hr>
+    <h1>VIDEO DO YOUTUBE</h1>
+    
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/E01LDVj0Rpg?si=XGiU2lAKKaMO85kZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/3hng-hmSv2Y?si=lqgoE2yCw4zUOX8V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+</html>

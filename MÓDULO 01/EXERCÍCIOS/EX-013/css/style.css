@@ -1,0 +1,26 @@
+@charset "UTF-8";
+/*ajuda a evitar conflitos com com compatibilidade*/
+
+
+body {
+    background-color: wheat;
+    color: blueviolet;
+    font-size: 12pt;
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+    color: cadetblue;
+}
+h2{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+
+a {
+    color: darkred;
+    text-decoration: none;
+}

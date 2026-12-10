@@ -1,0 +1,49 @@
+@charset "UTF-8";
+@font-face {
+    font-family: Kinkee;
+    src: url('../fonts/KINKEE__.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: Burger;
+    src: url(../fonts/Insaniburger.woff2) format('woff2'), url(../fonts/Insanibc.woff) format('woff'), url('../fonts/Insanibc.ttf') format('truetype'), url('../fonts/Insanibu.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: Facebook;
+    src: url('../fonts/FacebookNarrowAppRegular.ttf') format('truetype');
+}
+
+.azul {
+    color: #1877F2;
+}
+
+body {
+    height: 100vh;
+    background-color: white;
+    text-align: center;
+}
+
+h1 {
+    font-family: Kinkee;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 7em;
+    color: black;
+}
+
+h2 {
+    font-family: Burger;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 3em;
+    color: Black;
+}
+
+p {
+    font-family: Facebook;
+    text-align: left;
+    font-size: 3em;
+}

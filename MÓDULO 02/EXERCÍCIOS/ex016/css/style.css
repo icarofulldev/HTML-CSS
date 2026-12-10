@@ -1,0 +1,10 @@
+@charset "UTF-8";
+
+        * {
+            text-align: center;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: linear-gradient(to top, #338E9C, #39B5D4, #3953D4);
+        }

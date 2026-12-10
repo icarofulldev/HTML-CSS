@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Relatório de Análise Ética - COMPAS</title>
+  <style>
+    @page { size: A4; margin: 20mm; }
+    body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.5; color: #2d3748; margin: 0; padding: 0; }
+    .header { border-bottom: 2px solid #1a2b4c; padding-bottom: 10px; margin-bottom: 15px; }
+    h1 { font-size: 16pt; color: #1a2b4c; margin: 0 0 8px 0; text-transform: uppercase; }
+    .meta { font-size: 9pt; color: #4a5568; }
+    h2 { font-size: 11pt; color: #1a2b4c; border-bottom: 1px solid #e2e8f0; padding-bottom: 3px; margin-top: 15px; margin-bottom: 6px; text-transform: uppercase; }
+    p, ul { margin: 0 0 8px 0; }
+    ul { padding-left: 18px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 9pt; }
+    th, td { border: 1px solid #cbd5e0; padding: 6px 8px; text-align: left; vertical-align: top; }
+    th { background-color: #edf2f7; color: #1a2b4c; }
+    .highlight { background-color: #f7fafc; border-left: 3px solid #1a2b4c; padding: 6px 10px; margin: 8px 0; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Relatório de Análise Ética e Governança: O Caso COMPAS</h1>
+    <div class="meta">
+      <strong>Autor:</strong> Ícaro Saraiva Silveira | <strong>Curso:</strong> Análise e Desenvolvimento de Sistemas | <strong>Área:</strong> Governança de Dados e IA
+    </div>
+  </div>
+
+  <h2>1. Contextualização e Descrição do Dilema Ético</h2>
+  <p>O uso de sistemas de Inteligência Artificial no âmbito da justiça preditiva tem crescido com a promessa de otimizar processos operacionais e conferir maior objetividade às decisões judiciais. O software COMPAS (<em>Correctional Offender Management Profiling for Alternative Sanctions</em>), desenvolvido pela empresa Equivant (antiga Northpointe), foi adotado nos EUA para calcular o risco de reincidência criminal de réus.</p>
+  <p>Em 2016, a organização <em>ProPublica</em> revelou disparidades raciais graves no algoritmo:</p>
+  <ul>
+    <li><strong>Falsos Positivos (Erro contra o réu):</strong> Réus negros que não voltaram a delinquir foram classificados como de "alto risco" em 44,9% dos casos, contra 23,5% para réus brancos.</li>
+    <li><strong>Falsos Negativos (Erro a favor do réu):</strong> Réus brancos que voltaram a cometer crimes foram rotulados como de "baixo risco" quase duas vezes mais que réus negros (47,7% contra 28,0%).</li>
+  </ul>
+
+  <h2>2. Escopo da Análise e Mapeamento de Stakeholders</h2>
+  <p>O escopo limita-se à avaliação do viés algorítmico, opacidade institucional e violação de direitos fundamentais causados por modelos preditivos no sistema penal.</p>
+  <ul>
+    <li><strong>Afetados Diretos (Réus e Apenados):</strong> Sujeitos às decisões do sistema, enfrentando riscos desproporcionais de privação de liberdade.</li>
+    <li><strong>Decisores (Magistrados e Promotores):</strong> Usuários do sistema sujeitos ao viés de automação (<em>automation bias</em>).</li>
+    <li><strong>Desenvolvedores (Equivant/Northpointe):</strong> Entidades privadas responsáveis pela arquitetura proprietária.</li>
+    <li><strong>Sociedade Civil:</strong> Afetada pela erosão da confiança nas instituições e perpetuação do racismo estrutural.</li>
+  </ul>
+
+  <h2>3. Avaliação de Viés e Impactos na Equidade</h2>
+  <p>A análise técnica do COMPAS revela a presença de dois tipos principais de viés:</p>
+  <ul>
+    <li><strong>Viés Histórico:</strong> O histórico de policiamento ostensivo em bairros de minoria fez com que "novas prisões" fossem usadas como proxy de reincidência, medindo a taxa de abordagem policial e não o crime real.</li>
+    <li><strong>Viés de Variáveis Proxy:</strong> Questionários com 137 perguntas utilizam variáveis indiretas fortemente correlacionadas com raça e condição socioeconômica.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Dimensão</th>
+        <th>Impacto Identificado no Caso COMPAS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Distribuição de Riscos</strong></td>
+        <td>Transferência injusta do fardo penal para minorias raciais.</td>
+      </tr>
+      <tr>
+        <td><strong>Tratamento Isonômico</strong></td>
+        <td>Violação do princípio da igualdade perante a lei.</td>
+      </tr>
+      <tr>
+        <td><strong>Validação de Métricas</strong></td>
+        <td>Preservação de taxas de erro desiguais sob justificativa de "paridade".</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. Transparência, Explicabilidade e o Efeito Caixa-Preta</h2>
+  <p>O COMPAS opera sob o modelo de <strong>Caixa-Preta (Black-Box)</strong> sob alegação de segredo comercial.</p>
+  <ul>
+    <li><strong>Devido Processo Legal:</strong> A opacidade impede o réu de contestar os cálculos da nota de risco.</li>
+    <li><strong>Afronta à LGPD (Art. 20):</strong> Viola o direito à explicação e à revisão humana de decisões automatizadas.</li>
+    <li><strong>Modelos Explicáveis:</strong> Decisões penais exigem arquiteturas interpretáveis por design (<em>White-Box</em>).</li>
+  </ul>
+
+  <h2>5. Governança, Regulação e Ethical AI by Design</h2>
+  <p>A aplicação retrospectiva de frameworks de governança demonstra falha na adoção de princípios preventivos:</p>
+  <ul>
+    <li>Ausência de Relatório de Impacto à Proteção de Dados (RIPD).</li>
+    <li>Otimização do algoritmo apenas para acurácia geral, ignorando a equidade nas taxas de erro.</li>
+    <li>Falta de monitoramento e auditoria independente contínua.</li>
+  </ul>
+
+  <h2>6. Posicionamento Profissional e Recomendações de Mitigação</h2>
+  <div class="highlight">
+    <strong>Posicionamento:</strong> Defende-se a <strong>SUSPENSÃO IMEDIATA</strong> da ferramenta para fins de tomada de decisão penal até reestruturação completa.
+  </div>
+  <ul>
+    <li><strong>Substituição por Código Aberto (White-Box):</strong> Modelos transparentes e auditáveis sem variáveis proxy raciais.</li>
+    <li><strong>Auditoria Algorítmica Independente:</strong> Testes de estresse por entidades acadêmicas e de direitos humanos.</li>
+    <li><strong>Supervisão Humana Obrigatória (Art. 20 LGPD):</strong> Caráter estritamente consultivo e garantia de fundamentação humana individualizada.</li>
+  </ul>
+
+</body>
+</html>

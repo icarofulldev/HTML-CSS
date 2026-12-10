@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+
+    <style>
+        .especial:hover {
+            color: white;
+            background-color: black;
+            text-decoration: none;
+        }
+
+        .especial::before {
+            content: '>>';
+            font-weight: lighter;
+        }
+
+        .especial::after {
+            content: '<<';
+            font-weight: lighter;
+        }
+
+        body {
+            font: normal 1em Arial, Helvetica, sans-serif;
+        }
+
+        .ancora{
+            font-weight: bold;
+            text-decoration: none;
+            color: red;
+        }
+
+        .ancora:visited {
+            color: darkred;
+        }
+
+        .ancora:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Personalizando link</h1>
+    <p>
+        Para aprender HTML 5 e CSS3, acesse o: 
+        <a href="https://github.com/gustavoguanabara/html-css/tree/master/aulas-pdf" hreflang="pt-br" target="_blank" rel="external" class="ancora especial">
+            Github do Guanabara
+        </a>
+    </p>
+    <p>
+        Se quiser ver a W3C: 
+        <a href="https://www.w3.org/" hreflang="en" target="_blank" rel="external" class="ancora especial">
+            Site W3C
+        </a>
+    </p>
+    <p>
+        Para acessar a aula que ensina isso: 
+        <a href="https://www.youtube.com/watch?v=TZuVpJmSNSE&list=PLHz_AreHm4dlUpEXkY1AyVLQGcpSgVF8s&index=19" hreflang="pt-br" target="_blank" rel="external" class="ancora especial">
+            AULA
+        </a>
+    </p>
+    
+</body>
+</html>
